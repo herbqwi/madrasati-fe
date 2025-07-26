@@ -1,0 +1,37 @@
+{
+  "header": {
+    "schoolName": "مدرسة غرينوود الابتدائية",
+    "schoolType": "مدرسة ابتدائية"
+  },
+  "sideBar": {
+    "home": "الرئيسية",
+    "classes": "فصولي",
+    "classesAll": "جميع الفصول",
+    "grade1A": "الصف الأول-أ",
+    "grade2B": "الصف الثاني-ب",
+    "students": "الطلاب",
+    "allStudents": "جميع الطلاب",
+    "addStudent": "إضافة طالب",
+    "studentReports": "تقارير الطلاب",
+    "assignments": "الواجبات",
+    "allAssignments": "جميع الواجبات",
+    "createAssignment": "إنشاء واجب",
+    "gradeAssignments": "تقييم الواجبات",
+    "grades": "الدرجات",
+    "gradebook": "دفتر الدرجات",
+    "reportCards": "بطاقات التقارير",
+    "gradeAnalysis": "تحليل الدرجات",
+    "attendance": "الحضور",
+    "takeAttendance": "تسجيل الحضور",
+    "attendanceReports": "تقارير الحضور",
+    "absentStudents": "الطلاب الغائبون",
+    "reports": "التقارير",
+    "studentProgress": "تقدم الطلاب",
+    "classPerformance": "أداء الفصول",
+    "attendanceSummary": "ملخص الحضور",
+    "communication": "التواصل",
+    "messages": "الرسائل",
+    "announcements": "الإعلانات",
+    "parentContact": "اتصال أولياء الأمور"
+  }
+}

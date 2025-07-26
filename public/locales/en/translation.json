@@ -1,0 +1,37 @@
+{
+  "header": {
+    "schoolName": "Greenwood Elementary School",
+    "schoolType": "Elementary School"
+  },
+  "sideBar": {
+    "home": "Home",
+    "classes": "My Classes",
+    "classesAll": "All Classes",
+    "grade1A": "Grade 1-A",
+    "grade2B": "Grade 2-B",
+    "students": "Students",
+    "allStudents": "All Students",
+    "addStudent": "Add Student",
+    "studentReports": "Student Reports",
+    "assignments": "Assignments",
+    "allAssignments": "All Assignments",
+    "createAssignment": "Create Assignment",
+    "gradeAssignments": "Grade Assignments",
+    "grades": "Grades",
+    "gradebook": "Gradebook",
+    "reportCards": "Report Cards",
+    "gradeAnalysis": "Grade Analysis",
+    "attendance": "Attendance",
+    "takeAttendance": "Take Attendance",
+    "attendanceReports": "Attendance Reports",
+    "absentStudents": "Absent Students",
+    "reports": "Reports",
+    "studentProgress": "Student Progress",
+    "classPerformance": "Class Performance",
+    "attendanceSummary": "Attendance Summary",
+    "communication": "Communication",
+    "messages": "Messages",
+    "announcements": "Announcements",
+    "parentContact": "Parent Contact"
+  }
+}

@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@100..900&display=swap');
+@import 'tailwindcss';
+@plugin "tailwindcss-animate";
+@import '../styles/base.css';
+@import '../styles/theme.css';
+@import '../styles/colors.css';
+@import '../styles/utils.css';
+@import '../styles/fonts.css';
+@import '../styles/animations.css';
+
+@custom-variant dark (&:is(.dark *));
