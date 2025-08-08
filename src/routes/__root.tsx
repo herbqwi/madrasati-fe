@@ -1,20 +1,33 @@
 import { useEffect } from 'react';
 
 import type { QueryClient } from '@tanstack/react-query';
-import { Outlet, createRootRouteWithContext } from '@tanstack/react-router';
-import { TanStackRouterDevtools } from '@tanstack/react-router-devtools';
+import {
+  Outlet,
+  createRootRouteWithContext,
+  redirect
+} from '@tanstack/react-router';
 import { useTranslation } from 'react-i18next';
-
-import AppHeader from '@/components/core/app-header';
-import AppSidebar from '@/components/core/app-sidebar/app-sidebar';
-import Layout from '@/components/core/layout';
 
 interface MyRouterContext {
   queryClient: QueryClient;
 }
 
 export const Route = createRootRouteWithContext<MyRouterContext>()({
-  component: Root
+  component: Root,
+  beforeLoad: ({ matches }) => {
+    const targetRoute = matches[matches.length - 1];
+    const routeStaticData: { noProtection?: boolean; isAuthRoute?: boolean } =
+      targetRoute?.staticData;
+    const isAuthRoute = routeStaticData?.isAuthRoute;
+
+    const isAuthenticated = true;
+    if (!isAuthenticated && !isAuthRoute) {
+      throw redirect({
+        to: '/sign-in',
+        replace: true
+      });
+    }
+  }
 });
 
 function Root() {
@@ -26,16 +39,8 @@ function Root() {
   }, [dir]);
 
   return (
-    <div className="flex w-full" dir={dir}>
-      <AppSidebar />
-      <div className="flex w-full flex-col">
-        <AppHeader />
-        <main className="flex-1 p-6">
-          <Outlet />
-        </main>
-      </div>
-      <TanStackRouterDevtools />
-      <Layout />
+    <div className="flex flex-col w-full" dir={dir}>
+      <Outlet />
     </div>
   );
 }

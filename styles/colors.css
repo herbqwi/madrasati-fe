@@ -18,6 +18,9 @@
   --error-bg: #fde8e8;
   --error-foreground: #f46a6a;
 
+  /* Selection */
+  --selection-background: #f9f2ff;
+
   /* Shadcn defaults */
   --background: oklch(1 0 0);
   --foreground: #0a1b39;

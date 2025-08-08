@@ -1,20 +1,69 @@
 import * as React from 'react';
+import { useRef } from 'react';
 
+import type { BaseIconProps } from '@/@types/lucide-icons';
 import { cn } from '@/lib/utils';
+import { type VariantProps, cva } from 'class-variance-authority';
 
-function Input({ className, type, ...props }: React.ComponentProps<'input'>) {
+const inputVariants = cva(
+  'justify-start items-center gap-x-2 overflow-hidden border-input flex w-full min-w-0 rounded-md border text-sm shadow-xs transition-[color,box-shadow] has-disabled:opacity-60 has-disabled:pointer-events-none focus-within:border-ring focus-within:ring-ring/50 focus-within:ring-[3px] active:border-ring active:ring-ring/50 active:ring-[3px]',
+  {
+    variants: {
+      boxSize: {
+        default: 'h-9 px-4',
+        sm: 'h-8 px-3 text-xs',
+        lg: 'h-9 px-3',
+        xl: 'h-10 px-3',
+        icon: 'size-9'
+      }
+    },
+    defaultVariants: {
+      boxSize: 'default'
+    }
+  }
+);
+
+type InputProps = React.ComponentProps<'input'> &
+  VariantProps<typeof inputVariants> & {
+    prefixIcon?: React.ComponentType<BaseIconProps>;
+    suffixIcon?: React.ComponentType<BaseIconProps>;
+  };
+
+function Input({
+  className,
+  type,
+  boxSize,
+  prefixIcon: PrefixIcon,
+  suffixIcon: SuffixIcon,
+  ...props
+}: InputProps) {
+  const ref = useRef<HTMLInputElement>(null);
+
   return (
-    <input
-      type={type}
-      data-slot="input"
-      className={cn(
-        'file:text-foreground placeholder:text-muted-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 border-input flex h-9 w-full min-w-0 rounded-md border bg-transparent px-3 py-1 text-base shadow-xs transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm',
-        'focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px]',
-        'aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive',
-        className
+    <div
+      className={cn(inputVariants({ boxSize, className }))}
+      onClick={() => ref.current?.focus()}
+    >
+      {PrefixIcon && (
+        <PrefixIcon
+          className="shrink-0 text-muted-foreground/80 size-4 z-0"
+          strokeWidth={1.5}
+        />
       )}
-      {...props}
-    />
+      <input
+        ref={ref}
+        className="w-full placeholder:text-muted-foreground/70 bg-transparent outline-none h-full py-2"
+        type={type}
+        data-slot="input"
+        {...props}
+      />
+      {SuffixIcon && (
+        <SuffixIcon
+          className="shrink-0 text-muted-foreground/80 size-4 z-0"
+          strokeWidth={1.5}
+        />
+      )}
+    </div>
   );
 }
 

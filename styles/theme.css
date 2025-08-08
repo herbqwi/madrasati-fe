@@ -27,6 +27,9 @@
   --color-error-bg: var(--error-bg);
   --color-error-foreground: var(--error-foreground);
 
+  /* Selection */
+  --color-selection-background: var(--selection-background);
+
   /* Shadcn defaults */
   --color-background: var(--background);
   --color-foreground: var(--text-primary);
