@@ -29,7 +29,7 @@ function Separator({
       {...props}
     >
       {label && (
-        <p className="absolute inset-x-0 -top-2 mx-auto inline-block w-fit px-2 text-sm bg-white">
+        <p className="absolute inset-x-0 -top-2 mx-auto inline-block w-fit rounded-full border border-black/10 px-2 text-xs bg-background text-muted-foreground">
           {label}
         </p>
       )}

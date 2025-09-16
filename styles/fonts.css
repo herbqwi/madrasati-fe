@@ -33,9 +33,19 @@
   line-height: clamp(20px, 1.1rem + 0.5vw, 1.5rem);
 }
 
+@utility text-xxs {
+  font-size: clamp(10.5px, 0.1rem + 0.25vw, 0.875rem) !important;
+  line-height: clamp(14px, 0.5rem + 0.5vw, 1.25rem) !important;
+}
+
+@utility text-xs {
+  font-size: clamp(12px, 0.3rem + 0.25vw, 0.875rem) !important;
+  line-height: clamp(16px, 0.6rem + 0.5vw, 1.25rem) !important;
+}
+
 @utility text-sm {
-  font-size: clamp(12px, 0.7rem + 0.25vw, 0.875rem) !important;
-  line-height: clamp(16px, 0.9rem + 0.5vw, 1.25rem) !important;
+  font-size: clamp(12px, 0.6rem + 0.25vw, 0.875rem) !important;
+  line-height: 1 !important;
 }
 
 @utility text-md {

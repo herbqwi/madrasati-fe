@@ -1,0 +1,9 @@
+export { default as Person1 } from './person-1.jpg';
+export { default as Person2 } from './person-2.jpg';
+export { default as Person3 } from './person-3.jpg';
+export { default as Person4 } from './person-4.jpg';
+export { default as Person5 } from './person-5.jpg';
+export { default as HeaderIcon1 } from './header-icon-1';
+export { default as HeaderIcon2 } from './header-icon-2';
+export { default as HeaderIcon3 } from './header-icon-3';
+export { default as HeaderIcon4 } from './header-icon-4';

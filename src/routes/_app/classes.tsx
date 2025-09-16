@@ -1,9 +1,11 @@
 import { createFileRoute } from '@tanstack/react-router'
+import { useTranslation } from 'react-i18next'
 
 export const Route = createFileRoute('/_app/classes')({
   component: RouteComponent,
 })
 
 function RouteComponent() {
-  return <div>Hello "/_app/classes"!</div>
+  const { t } = useTranslation()
+  return <div>{t('pages.classes.hello')}</div>
 }

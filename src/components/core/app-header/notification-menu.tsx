@@ -8,6 +8,7 @@ import {
   PopoverContent,
   PopoverTrigger
 } from '@/components/ui/popover';
+import { useTranslation } from 'react-i18next';
 
 const initialNotifications = [
   {
@@ -77,6 +78,7 @@ function Dot({ className }: { className?: string }) {
 }
 
 export default function NotificationMenu() {
+  const { t } = useTranslation();
   const [notifications, setNotifications] = useState(initialNotifications);
   const unreadCount = notifications.filter((n) => n.unread).length;
 
@@ -106,7 +108,7 @@ export default function NotificationMenu() {
           size="icon"
           variant="ghost"
           className="text-muted-foreground relative size-8 rounded-full shadow-none"
-          aria-label="Open notifications"
+          aria-label={t('ui.notifications.openAriaLabel')}
         >
           <BellIcon size={16} aria-hidden="true" />
           {unreadCount > 0 && (
@@ -119,13 +121,13 @@ export default function NotificationMenu() {
       </PopoverTrigger>
       <PopoverContent className="w-80 p-1">
         <div className="flex items-baseline justify-between gap-4 px-3 py-2">
-          <div className="text-sm font-semibold">Notifications</div>
+          <div className="text-sm font-semibold">{t('ui.notifications.title')}</div>
           {unreadCount > 0 && (
             <button
               className="text-xs font-medium hover:underline"
               onClick={handleMarkAllAsRead}
             >
-              Mark all as read
+              {t('ui.notifications.markAllAsRead')}
             </button>
           )}
         </div>
@@ -160,7 +162,7 @@ export default function NotificationMenu() {
               </div>
               {notification.unread && (
                 <div className="absolute end-0 self-center">
-                  <span className="sr-only">Unread</span>
+                  <span className="sr-only">{t('common.a11y.unread')}</span>
                   <Dot />
                 </div>
               )}

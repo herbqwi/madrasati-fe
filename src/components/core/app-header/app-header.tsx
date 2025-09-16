@@ -1,4 +1,5 @@
 import { useId } from 'react';
+import { useTranslation } from 'react-i18next';
 
 import { School, SearchIcon } from 'lucide-react';
 
@@ -12,6 +13,7 @@ import { Popover, PopoverTrigger } from '@/components/ui/popover';
 
 export default function AppHeader() {
   const id = useId();
+  const { t } = useTranslation();
 
   return (
     <header className="border-b px-4 md:px-6">
@@ -28,7 +30,7 @@ export default function AppHeader() {
               className="text-primary flex items-center gap-x-2 hover:text-primary/90"
             >
               <School />
-              <p className="font-medium">مدرستي</p>
+              <p className="font-medium">{t('app.brand')}</p>
             </a>
           </div>
         </div>
@@ -36,7 +38,7 @@ export default function AppHeader() {
           <Input
             id={id}
             boxSize="lg"
-            placeholder="البحث"
+            placeholder={t('app.searchPlaceholder')}
             type="search"
             prefixIcon={SearchIcon}
           />

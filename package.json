@@ -1,5 +1,5 @@
 {
-  "name": "school-management-system",
+  "name": "madrasati",
   "private": true,
   "type": "module",
   "scripts": {
@@ -15,8 +15,8 @@
     "localesgen": "typesafe-i18n"
   },
   "dependencies": {
-    "@auth0/auth0-react": "^2.4.0",
-    "@hookform/resolvers": "^5.2.0",
+    "@hookform/resolvers": "^5.2.1",
+    "@radix-ui/react-checkbox": "^1.3.3",
     "@radix-ui/react-dialog": "^1.1.14",
     "@radix-ui/react-label": "^2.1.7",
     "@radix-ui/react-select": "^2.2.5",
@@ -35,6 +35,8 @@
     "@tanstack/react-router": "^1.121.2",
     "@tanstack/react-router-devtools": "^1.121.2",
     "@tanstack/router-plugin": "^1.121.2",
+    "@trpc/client": "^10.45.2",
+    "axios": "^1.11.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "framer-motion": "^12.23.9",

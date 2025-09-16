@@ -2,9 +2,10 @@ import * as React from 'react';
 
 import { cn } from '@/lib/utils';
 import { type VariantProps, cva } from 'class-variance-authority';
+import type { BaseIconProps } from '@/@types/lucide-icons';
 
 const buttonVariants = cva(
-  "inline-flex cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-[color,box-shadow] disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px]",
+  "inline-flex cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all duration-200 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px]",
   {
     variants: {
       variant: {
@@ -23,7 +24,8 @@ const buttonVariants = cva(
         default: 'h-9 px-4 py-2',
         sm: 'h-8 rounded-md px-3 text-xs',
         lg: 'h-10 rounded-md px-8',
-        icon: 'size-9'
+        xxl: 'h-11 rounded-md px-8',
+        icon: ''
       }
     },
     defaultVariants: {
@@ -34,15 +36,26 @@ const buttonVariants = cva(
 );
 
 type ButtonProps = React.ComponentProps<'button'> &
-  VariantProps<typeof buttonVariants>;
+  VariantProps<typeof buttonVariants> & {
+    prefixIcon?: React.ComponentType<BaseIconProps>;
+    suffixIcon?: React.ComponentType<BaseIconProps>;
+  };
 
-function Button({ className, variant, size, ...props }: ButtonProps) {
+function Button({ className, variant, size, prefixIcon: PrefixIcon, suffixIcon: SuffixIcon, children, ...props }: ButtonProps) {
   return (
     <button
       data-slot="button"
       className={cn(buttonVariants({ variant, size, className }))}
       {...props}
-    />
+    >
+      {PrefixIcon && (
+        <PrefixIcon className="size-4 shrink-0" strokeWidth={1.5} />
+      )}
+      {children}
+      {SuffixIcon && (
+        <SuffixIcon className="size-4 shrink-0" strokeWidth={1.5} />
+      )}
+    </button>
   );
 }
 

@@ -1,6 +1,7 @@
 @layer base {
   * {
     @apply border-border outline-ring/50;
+    color: var(--foreground);
   }
 
   html {
@@ -42,11 +43,20 @@
   select:-webkit-autofill,
   select:-webkit-autofill:hover,
   select:-webkit-autofill:focus {
-    -webkit-text-fill-color: var(--color-text-wprimary);
-    -webkit-box-shadow:
-      0 0 0px 1000px var(--color-selection-background) inset,
-      0 0 0px 1000px var(--color-selection-background);
-    transition-duration: 0s;
-    animation-duration: 0s;
+    -webkit-text-fill-color: var(--foreground) !important;
+    -webkit-box-shadow: 0 0 0px 1000px var(--base-line-light) inset, 0 0 0px 1000px var(--base-line-light) !important;
+    transition-duration: 0s !important;
+    animation-duration: 0s !important;
+  }
+
+  input[type='number']::-webkit-outer-spin-button,
+  input[type='number']::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  input[type='number'] {
+    -moz-appearance: textfield;
+    appearance: textfield;
   }
 }

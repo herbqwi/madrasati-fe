@@ -159,7 +159,6 @@ export function SidebarContent() {
           const isExpanded =
             expandedItemId === item.id && state !== 'collapsed';
 
-          // When clicking a parent, expand + navigate to its first child
           const onMainClick = () => {
             if (!hasSubItems) return;
             toggleItem(item.id);

@@ -243,5 +243,4 @@ export const assignments: Assignment[] = [
   }
 ];
 
-// Current logged-in teacher (you can change this to simulate different teachers)
 export const currentTeacher = teachers[0];

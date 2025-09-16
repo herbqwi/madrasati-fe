@@ -1,0 +1,15 @@
+---
+alwaysApply: true
+---
+- When creating a new component, keep in mind to keep the logic always separated from the actaul component, the logic should live inside the hooks folder, with the same path as the component, for example if the component is inside "components/pages/X.tsx" the hook should be "hooks/pages/X.ts"
+- Do not destruct props, never do that, you should define an interface or type above the component or hook or whatever with the props you need, and you should not destruct the props, and you shuold pass them as they are and use them in other components, for example you're not allowed to pass props.x or props.y, just pass props, and use it in whichever component you'd like.
+- You shuold put all constants inside a single file with the same path as the component/hook, for example if the component is inside "components/pages/X.tsx" the hook should be "constants/pages/X.ts"
+- Keep in mind we have 3 levels of files, they are: core, pages, and common, core is the stuff that are used in every single page in our system like the header, or side bar, or stuff like that, the commong would be the components that could be used anywhere in the system, like the Button for example, the pages, are components that are specific to a certain page, like the login form in the login page for example.
+- You should make the page components inside the /routes directory, as minimal and as simple as possible, and if there are any complications, just move them to sub components in the components folder, in the correct order, for example if the component is inside "routes/_app/X.tsx" the subcomponents path should be "components/pages/_app/X.tsx"
+- As I told you, each component's logic should be inside a hook, and that hook should be called exactly as the component, for example SignIn component's hook would be called "signIn" and not "signInHook", in camel case, and you're never ever allowed to destruct this as well, when you pass it to lower components, pass it as it is.
+- When you create a component inside of a component (For exmaple component Y is used inside of X), you would create a new folder in components/(pages)/page_name for example, that folder shuold be named after X, and should contain X.tsx, and should contain Y.tsx as well.
+- You should create index.ts files only for every route once, for expamle I have a route that's called "routes/_app/assignments.tsx", this allows you to create an index.ts file in "components/_app/assignments/index.ts", and same thing for hooks, and for constants, and for everything else, you should not create index.ts for anything else, please make sure to check this rule every single time, it's very important, and make sure when you import, to import the index.ts version (with the export {default as X} from './x or whatever) if it's there.
+- Please add no spaces in TSX code, I mean HTML code.
+- Please add no comments to the code.
+- Use flex gaps instead of margins when possible.
+- All the components/hooks must be default exported (export default function ..., and should be exported inside of their index.ts file as welll (export {default as X} from './x))

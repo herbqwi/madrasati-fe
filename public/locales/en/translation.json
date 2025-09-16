@@ -33,5 +33,158 @@
     "messages": "Messages",
     "announcements": "Announcements",
     "parentContact": "Parent Contact"
+  },
+  "app": {
+    "brand": "Madrasati",
+    "searchPlaceholder": "Search"
+  },
+  "languages": {
+    "ar": "Arabic",
+    "en": "English"
+  },
+  "common": {
+    "password": {
+      "toggle": "Show/Hide password"
+    },
+    "alt": {
+      "schoolImage": "School image",
+      "profileImage": "Profile image",
+      "universityIcon": "University icon"
+    },
+    "a11y": {
+      "close": "Close",
+      "more": "More",
+      "unread": "Unread",
+      "breadcrumb": "Breadcrumb"
+    }
+  },
+  "errors": {
+    "unknown": "An unknown error occurred",
+    "requestFailed": "Could not complete the request",
+    "server": "Server error, please try again later",
+    "rateLimited": "Too many attempts, please try later",
+    "auth": {
+      "invalidCredentials": "Invalid credentials",
+      "forbidden": "You are not allowed to access this"
+    }
+  },
+  "validation": {
+    "citizenshipId": {
+      "required": "Please enter your ID number",
+      "digits9": "ID number must be 9 digits",
+      "invalid": "Invalid citizenship ID"
+    },
+    "password": {
+      "required": "Please enter your password"
+    }
+  },
+  "auth": {
+    "signIn": {
+      "header": {
+        "title": "Welcome back",
+        "subtitle": "Please enter your credentials to continue."
+      },
+      "form": {
+        "citizenshipId": {
+          "label": "ID Number",
+          "placeholder": "Enter your ID number",
+          "ariaLabel": "ID number"
+        },
+        "password": {
+          "label": "Password",
+          "placeholder": "Enter your password",
+          "ariaLabel": "Password"
+        },
+        "rememberMe": "Remember me for {{days}} days",
+        "submit": {
+          "label": "Sign in",
+          "loading": "Signing in .."
+        }
+      },
+      "help": {
+        "question": "Having trouble?",
+        "contactAdmin": "Contact administration"
+      },
+      "testimonials": {
+        "fullMarks": "Full marks",
+        "items": [
+          {
+            "quote": "The system saved us from a lot of complex paperwork. Now everything is digital and professionally organized.",
+            "author": "Mr. Ahmed Al-Otaibi",
+            "meta": "Activities Supervisor"
+          },
+          {
+            "quote": "Since using the platform, paperwork time decreased and report quality increased. Students and parents are always up to date.",
+            "author": "Mr. Khaled Al-Mutairi",
+            "meta": "Student Affairs Vice Principal"
+          },
+          {
+            "quote": "The system makes school management easy and transparent. Attendance, grades, and communication all in one place — a smooth and secure experience.",
+            "author": "Mr. Samer Al-Abdullah",
+            "meta": "Al-Noor School Principal"
+          },
+          {
+            "quote": "Integration with the schedule and attendance saved us hours weekly, and the Arabic interface is clear for everyone.",
+            "author": "Mr. Mazen Al-Subaie",
+            "meta": "Academic Supervisor"
+          },
+          {
+            "quote": "A great system that helped us organize the educational process perfectly. Communication with parents became easier and more effective.",
+            "author": "Mr. Mohammed Al-Ahmad",
+            "meta": "High School Principal"
+          },
+          {
+            "quote": "Thanks to this system, we saved time and effort in managing students and teachers. Easy interface and excellent results.",
+            "author": "Mr. Fahd Al-Qahtani",
+            "meta": "Student Affairs Coordinator"
+          },
+          {
+            "quote": "Smart reports and detailed analytics made decisions faster and more accurate. Truly an integrated system.",
+            "author": "Mr. Abdulaziz Al-Shahri",
+            "meta": "IT Director"
+          },
+          {
+            "quote": "I loved the simplicity and ease of use. All information is at hand, and support is excellent.",
+            "author": "Mr. Nawaf Al-Harbi",
+            "meta": "Math Teacher"
+          }
+        ]
+      }
+    }
+  }
+  ,
+  "ui": {
+    "userMenu": {
+      "option1": "Option 1",
+      "option2": "Option 2",
+      "option3": "Option 3",
+      "option4": "Option 4",
+      "option5": "Option 5",
+      "logout": "Logout"
+    },
+    "notifications": {
+      "openAriaLabel": "Open notifications",
+      "title": "Notifications",
+      "markAllAsRead": "Mark all as read"
+    },
+    "sidebar": {
+      "title": "Sidebar",
+      "mobileDescription": "Displays the mobile sidebar.",
+      "toggle": "Toggle Sidebar"
+    },
+    "theme": {
+      "toggleSr": "Theme toggle",
+      "toggleButtonName": "Theme Toggle Button"
+    }
+  },
+  "pages": {
+    "dashboard": { "title": "Dashboard" },
+    "classes": { "hello": "Hello \"/_app/classes\"!" },
+    "students": { "hello": "Hello \"/_app/students\"!" },
+    "assignments": { "hello": "Hello \"/_app/assignments\"!" },
+    "grades": { "hello": "Hello \"/_app/grades\"!" },
+    "messages": { "hello": "Hello \"/_app/messages\"!" },
+    "reports": { "hello": "Hello \"/_app/reports\"!" },
+    "attendance": { "hello": "Hello \"/_app/attendance\"!" }
   }
 }
